@@ -13,6 +13,7 @@ function useFetch() {
     try {
       const data = await getCompanies();
       setCompanies(data);
+      console.log(data);
     } catch (err) {
       console.log(err);
       setError("Failed to load companies");
